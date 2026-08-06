@@ -1,0 +1,14 @@
+# UI & File Handling
+streamlit
+PyPDF2
+
+# Core AI & Orchestration
+langchain
+langchain-core
+pydantic
+
+# LLM Provider (Google Gemini ONLY)
+langchain-google-genai
+
+# Environment Management
+python-dotenv
